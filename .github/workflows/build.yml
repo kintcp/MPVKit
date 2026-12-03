@@ -169,6 +169,11 @@ jobs:
       #     sed -i '' "s#\\\(Libswscale-GPL_checksum)#${LibswscaleGPL_checksum}#g" ./Package.swift
 
 
+      - name: Update generated package manifest
+        run: |
+          cp ./dist/release/Package.swift ./Package.swift
+          swift package dump-package > /dev/null
+
       - name: Push Package.swift
         uses: EndBug/add-and-commit@v9
         with:
