@@ -9,12 +9,19 @@ on:
       patch_ref:
         description: 'Private patch revision to build'
         default: 'main'
+      runner:
+        description: 'macOS build host'
+        type: choice
+        default: 'macos-15'
+        options:
+          - macos-15
+          - macos-15-intel
 
 jobs:
   build:
     permissions:
       contents: write
-    runs-on: macos-15
+    runs-on: ${{ inputs.runner || 'macos-15' }}
     steps:
       - uses: actions/checkout@v4
 
