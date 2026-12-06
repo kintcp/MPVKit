@@ -99,43 +99,43 @@ let package = Package(
 
         .binaryTarget(
             name: "MPVKit-GPL",
-            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.6/MPVKit-GPL.xcframework.zip",
-            checksum: "d7a4995c456ca97a9651d4ebe163a287b0383d9d163312342766a66990144285"
+            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.7-dovi.1/MPVKit-GPL.xcframework.zip",
+            checksum: "dc5647fd097ecbb962faa6447e99bcecfa94e5093bdc8d625e71623740aea2c6"
         ),
         .binaryTarget(
             name: "Libavcodec-GPL",
-            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.6/Libavcodec-GPL.xcframework.zip",
-            checksum: "af7ccab7a59a501026ffe6052308cbfeb509da042b94dbff9b99663284f6f265"
+            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.7-dovi.1/Libavcodec-GPL.xcframework.zip",
+            checksum: "d2d95f4d3cbe3bb42e37b3215f01873a12fe16be6336206f64aeab915982ed82"
         ),
         .binaryTarget(
             name: "Libavdevice-GPL",
-            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.6/Libavdevice-GPL.xcframework.zip",
-            checksum: "65ef2d72ef6c0617c1fc063ad538238019a0e6dfe0d05554baa738a3ae05976b"
+            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.7-dovi.1/Libavdevice-GPL.xcframework.zip",
+            checksum: "ab74cbedd76969db2635a5b750b81370c061c3af876a5db10e04a2b73bbb5b2e"
         ),
         .binaryTarget(
             name: "Libavformat-GPL",
-            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.6/Libavformat-GPL.xcframework.zip",
-            checksum: "01db422f5aec932928e8568c25d70fc6b23e7cd02c419d8c8b2d9dcc879a80af"
+            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.7-dovi.1/Libavformat-GPL.xcframework.zip",
+            checksum: "39695792e2b244cc95cdcfc5ee08491b4f42e27e1f4873c84a46b1cca0bb0595"
         ),
         .binaryTarget(
             name: "Libavfilter-GPL",
-            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.6/Libavfilter-GPL.xcframework.zip",
-            checksum: "49ab062f7b0b69ad91ad800bf9aa9f1ead2027dbd5ca4d6564e6bb975a7dc895"
+            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.7-dovi.1/Libavfilter-GPL.xcframework.zip",
+            checksum: "e1a425e89d5264ef804d695b08faa01ca95f3b0e2962d36f695799d2b20a7350"
         ),
         .binaryTarget(
             name: "Libavutil-GPL",
-            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.6/Libavutil-GPL.xcframework.zip",
-            checksum: "b2719086e16f21db4a1ec3e4d17208ebc85ebe287dc0a195af880506e4de818d"
+            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.7-dovi.1/Libavutil-GPL.xcframework.zip",
+            checksum: "18714e86e6d849c264c2d61b450f02c2da845da3aded29d0d74555e3277d054e"
         ),
         .binaryTarget(
             name: "Libswresample-GPL",
-            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.6/Libswresample-GPL.xcframework.zip",
-            checksum: "10a4336c69e56ea18655e5881309d1b205f51d83422ed3530f387ea71603596a"
+            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.7-dovi.1/Libswresample-GPL.xcframework.zip",
+            checksum: "833fcd9b293a997014386878c3e31e992fa02dd5e37a748ca695ca2f96aeecda"
         ),
         .binaryTarget(
             name: "Libswscale-GPL",
-            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.6/Libswscale-GPL.xcframework.zip",
-            checksum: "3000c0d576a3eade4e4efddebee622a8c0dc912692849f54604c03414a7f9b52"
+            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.7-dovi.1/Libswscale-GPL.xcframework.zip",
+            checksum: "89b9ef25dc332abdb712042d395a626b64fb882fbf5768ae9d0885c645e49711"
         ),
         //AUTO_GENERATE_TARGETS_BEGIN//
 
@@ -253,8 +253,8 @@ let package = Package(
 
         .binaryTarget(
             name: "Libplacebo",
-            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.6/Libplacebo.xcframework.zip",
-            checksum: "e1bfbf81d48db48285a0cea4ffcb5dda1e8020203903cda222751d2c5538ad3d"
+            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.7-dovi.1/Libplacebo.xcframework.zip",
+            checksum: "812e75910b955be8ab1b4eac8a1f19012e288db8e2b62fb3c11be085eccf13d1"
         ),
 
         .binaryTarget(
@@ -265,38 +265,38 @@ let package = Package(
 
         .binaryTarget(
             name: "Libavcodec",
-            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.6/Libavcodec.xcframework.zip",
-            checksum: "404254e38593bb475a907c6f50b5efba2ea2bff9ba03da5769770efa872e65f5"
+            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.7-dovi.1/Libavcodec.xcframework.zip",
+            checksum: "01448e8be19ec267528b870fb68ef736a639e5cbfdc7a7721ee4ac30d0878db4"
         ),
         .binaryTarget(
             name: "Libavdevice",
-            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.6/Libavdevice.xcframework.zip",
-            checksum: "9bea5ce8defebf4ce66ccfb19fe8ccef70ad0ad8561b3b31b50de673e57d9866"
+            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.7-dovi.1/Libavdevice.xcframework.zip",
+            checksum: "9f6bebdf5a3d4cc48c5a4b8a7d4b7dc1ec8c9c1e7e2f4979286dcbd2355001ee"
         ),
         .binaryTarget(
             name: "Libavformat",
-            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.6/Libavformat.xcframework.zip",
-            checksum: "509b032615d0209236561d2714a5d8325cb86d87ff06b108e6f4401fe8b9d7a2"
+            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.7-dovi.1/Libavformat.xcframework.zip",
+            checksum: "ae47fe2c7e485f77315bd5b46147f9ea1c5d97deedeeb1c9f7df584c78746cd0"
         ),
         .binaryTarget(
             name: "Libavfilter",
-            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.6/Libavfilter.xcframework.zip",
-            checksum: "2826faa9c636fed9c4e05de264839cd466d5cce4cf85b18b5bddaa7987a18727"
+            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.7-dovi.1/Libavfilter.xcframework.zip",
+            checksum: "d0de6739c149631228b205c1b0536bc7cf6cdf76c839c27c0b45d8acb9094f77"
         ),
         .binaryTarget(
             name: "Libavutil",
-            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.6/Libavutil.xcframework.zip",
-            checksum: "430c5ff494262ff8fc65b1a2b748c6edbf0c58526fcbe68518a297688e9a39bd"
+            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.7-dovi.1/Libavutil.xcframework.zip",
+            checksum: "ccfb42560861a312ff5e0ba369d56cfabdc1b3e3370f0be84c02c16e9f4c1beb"
         ),
         .binaryTarget(
             name: "Libswresample",
-            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.6/Libswresample.xcframework.zip",
-            checksum: "97ee30210a804a0ed5e7c095459c4f2bdb0c46e0e906a682cfd01607f6c6fc13"
+            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.7-dovi.1/Libswresample.xcframework.zip",
+            checksum: "21509351be4fd388e4b2db6d588db2b39112fb31a6f14189143a867ff9c1031a"
         ),
         .binaryTarget(
             name: "Libswscale",
-            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.6/Libswscale.xcframework.zip",
-            checksum: "5e78f27bb3b7aa501507df3b1c1d7529f9fab305ca88eac08d0d2d3a07eedc0c"
+            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.7-dovi.1/Libswscale.xcframework.zip",
+            checksum: "6283f58b6f2b774e94d3897bb1b419a407316be9b484b99a207c229c31fb4d5b"
         ),
 
         .binaryTarget(
@@ -313,8 +313,8 @@ let package = Package(
 
         .binaryTarget(
             name: "MPVKit",
-            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.6/MPVKit.xcframework.zip",
-            checksum: "092a94678a7bf90e958d3af3d7520cee9451d2caef9bcbb58edee02f26dcff91"
+            url: "https://github.com/kintcp/MPVKit/releases/download/0.41.7-dovi.1/MPVKit.xcframework.zip",
+            checksum: "e06c0412ca1f8c2924252d533398624fc3434b5261a91c84e55ed817c1c77800"
         ),
         //AUTO_GENERATE_TARGETS_END//
     ]
